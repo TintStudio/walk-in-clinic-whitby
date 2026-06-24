@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Walk-In Doctor for Medication Questions in Whitby | Dunlop St Medical Center - Discover more about Walk-In Doctor for Medication Questions in Whitby..">
+  <meta name="keywords" content="{{KEYWORDS}}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-for-medication-questions-in-whitby.html">
+  <link rel="icon" href="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/logo.jpeg" type="image/x-icon">
+  <title>Walk-In Doctor for Medication Questions in Whitby | Dunlop St Medical Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root {
+      --bg:       #ffffff;
+      --surface:  #f1f5f9;
+      --surface-2:#e2e8f0;
+      --dark:     #0f172a;
+      --mid:      #334155;
+      --muted:    #64748b;
+      --border:   #e2e8f0;
+      --accent:   #2563eb;
+      --accent-h: #1d4ed8;
+      --accent-pale: #dbeafe;
+      --cyan:     #0ea5e9;
+      --white:    #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.03em;
+    }
+
+    /* ── NAVBAR ── */
+    .upper-menu {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 52px;
+      height: 68px;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand-name a {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--dark);
+      text-decoration: none;
+      letter-spacing: -0.04em;
+    }
+
+    .brand-name a span { color: var(--accent); }
+
+    .menu-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .menu-links a {
+      color: var(--mid);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 6px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .menu-links a:hover {
+      background: var(--surface);
+      color: var(--dark);
+    }
+
+    .menu-links .contact-btn {
+      background: var(--accent) !important;
+      color: var(--white) !important;
+      padding: 8px 20px !important;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.2s !important;
+    }
+
+    .menu-links .contact-btn:hover {
+      background: var(--accent-h) !important;
+    }
+
+    /* dropdown */
+    .dropdown { position: relative; display: inline-block; }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      background: var(--white);
+      min-width: 230px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 16px 40px rgba(15,23,42,0.12);
+      z-index: 200;
+      overflow: hidden;
+      max-height: calc(100vh - 100px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: var(--border) transparent;
+    }
+
+    .dropdown-content::-webkit-scrollbar { width: 5px; }
+    .dropdown-content::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+    .dropdown-content.drop-up { top: auto; bottom: calc(100% + 6px); }
+    .dropdown:hover .dropdown-content { display: block; }
+
+    .dropdown-content ul { list-style: none; padding: 6px; }
+
+    .dropdown-content a {
+      color: var(--mid) !important;
+      padding: 9px 14px !important;
+      display: block;
+      font-size: 0.85rem;
+      border-radius: 6px;
+      transition: background 0.12s, color 0.12s;
+    }
+
+    .dropdown-content a:hover {
+      background: var(--surface) !important;
+      color: var(--accent) !important;
+    }
+
+    /* ── HERO ── */
+    #home {
+      position: relative;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      background: var(--dark);
+      overflow: hidden;
+    }
+
+    /* diagonal accent slab — the signature element */
+    #home::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -80px;
+      width: 520px;
+      height: 680px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--cyan) 100%);
+      clip-path: polygon(40% 0%, 100% 0%, 100% 100%, 0% 100%);
+      opacity: 0.15;
+    }
+
+    #home::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background: var(--white);
+      clip-path: polygon(0 100%, 100% 100%, 100% 0);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 96px 52px 120px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 20px;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 2px;
+      background: var(--cyan);
+    }
+
+    .hero-inner h1 {
+      font-size: clamp(2.4rem, 5.5vw, 4rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.1;
+      max-width: 700px;
+      margin-bottom: 24px;
+    }
+
+    .hero-inner h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero-accent-line {
+      width: 56px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), var(--cyan));
+      border-radius: 2px;
+      margin-top: 8px;
+    }
+
+    /* ── BANNER ── */
+    .banner-container { width: 100%; overflow: hidden; line-height: 0; }
+    .banner-image { width: 100%; height: 380px; object-fit: cover; display: block; }
+
+    /* ── INTRODUCTION ── */
+    #introduction {
+      background: var(--white);
+      padding: 88px 0 64px;
+    }
+
+    #introduction .max-w-7xl {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 52px;
+    }
+
+    .heading h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      font-weight: 700;
+      color: var(--dark);
+      position: relative;
+      padding: 20px 28px 20px 32px;
+      background: var(--surface);
+      border-radius: 8px;
+      margin-bottom: 32px;
+      letter-spacing: -0.04em;
+    }
+
+    .heading h1::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, var(--accent), var(--cyan));
+      border-radius: 4px 0 0 4px;
+    }
+
+    .intro p {
+      font-size: 1.05rem;
+      color: var(--mid);
+      line-height: 1.85;
+      max-width: 820px;
+      margin: 0 auto 22px;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin: 32px 0;
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .toc ul li a {
+      color: var(--mid);
+      font-weight: 500;
+      font-size: 0.875rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.15s;
+    }
+
+    .toc ul li a::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .toc ul li a:hover { color: var(--accent); }
+
+    /* ── CONTENT SECTIONS ── */
+    #content-images {
+      background: var(--surface);
+      padding: 80px 0;
+    }
+
+    #content-images .max-w-7xl {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 52px;
+    }
+
+    .content-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: stretch;
+      margin-bottom: 40px;
+      gap: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--white);
+      transition: box-shadow 0.25s;
+    }
+
+    .content-row:hover {
+      box-shadow: 0 12px 48px rgba(15,23,42,0.1);
+    }
+
+    .content-row.img-left .content-img-wrap  { order: 1; }
+    .content-row.img-left .content-text-wrap  { order: 2; }
+    .content-row.img-right .content-text-wrap { order: 1; }
+    .content-row.img-right .content-img-wrap  { order: 2; }
+
+    .content-img-wrap {
+      overflow: hidden;
+      min-height: 400px;
+      position: relative;
+    }
+
+    .content-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .content-row:hover .content-img-wrap img { transform: scale(1.04); }
+
+    .content-text-wrap {
+      padding: 48px 52px;
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content-row.img-right .content-text-wrap {
+      background: var(--surface);
+    }
+
+    .content-text-wrap h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.2;
+      margin-bottom: 16px;
+      letter-spacing: -0.04em;
+    }
+
+    .content-text-wrap h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.15rem;
+      color: var(--dark);
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .content-text-wrap p {
+      color: var(--mid);
+      font-size: 0.95rem;
+      line-height: 1.85;
+      margin-bottom: 14px;
+    }
+
+    .content-text-wrap ul,
+    .content-text-wrap ol {
+      color: var(--mid);
+      font-size: 0.93rem;
+      line-height: 1.8;
+      padding-left: 0;
+      margin-bottom: 14px;
+      list-style: none;
+    }
+
+    .content-text-wrap ul li,
+    .content-text-wrap ol li {
+      margin-bottom: 7px;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .content-text-wrap ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .content-text-wrap ol { counter-reset: ol-counter; }
+    .content-text-wrap ol li { counter-increment: ol-counter; }
+    .content-text-wrap ol li::before {
+      content: counter(ol-counter) '.';
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 0.85rem;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-pale);
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    .sub-section {
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .sub-section:hover {
+      border-color: var(--accent);
+      box-shadow: 0 4px 16px rgba(37,99,235,0.08);
+    }
+
+    .sub-section h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--dark);
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .sub-section p { color: var(--muted); font-size: 0.875rem; line-height: 1.65; }
+
+    @media (max-width: 768px) {
+      .content-row { grid-template-columns: 1fr; }
+      .content-row.img-left .content-img-wrap,
+      .content-row.img-left .content-text-wrap,
+      .content-row.img-right .content-img-wrap,
+      .content-row.img-right .content-text-wrap { order: unset; }
+      .content-img-wrap { min-height: 220px; }
+      .content-text-wrap { padding: 28px 24px; }
+    }
+
+    /* ── FAQs ── */
+    #faqs {
+      background: var(--white);
+      padding: 88px 0;
+    }
+
+    #faqs .max-w-7xl {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    #faqs h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      font-weight: 700;
+      color: var(--dark);
+      text-align: center;
+      margin-bottom: 10px;
+      letter-spacing: -0.04em;
+    }
+
+    #faqs .faq-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 48px;
+      font-size: 0.95rem;
+    }
+
+    .faq-section { display: flex; flex-direction: column; gap: 8px; }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+
+    .faq-item:hover { border-color: var(--accent); }
+
+    .faq-question {
+      cursor: pointer;
+      padding: 18px 20px;
+      background: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      font-size: 0.93rem;
+      color: var(--dark);
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-family: 'Space Grotesk', sans-serif;
+      transition: background 0.15s;
+    }
+
+    .faq-question:hover { background: var(--surface); }
+
+    .faq-question .faq-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.8rem;
+      color: var(--accent);
+      transition: transform 0.25s, background 0.2s;
+    }
+
+    .faq-open .faq-question { background: var(--accent-pale); }
+    .faq-open .faq-question .faq-icon { transform: rotate(45deg); background: var(--accent); color: var(--white); border-color: var(--accent); }
+
+    .faq-answer {
+      display: none;
+      padding: 16px 20px;
+      background: var(--surface);
+      color: var(--mid);
+      font-size: 0.9rem;
+      line-height: 1.8;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-open .faq-answer { display: block; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.55);
+      padding: 64px 0 32px;
+    }
+
+    footer .max-w-7xl {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 52px;
+    }
+
+    footer .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    @media (max-width: 768px) {
+      footer .grid { grid-template-columns: 1fr; }
+    }
+
+    footer h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--white);
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    footer p, footer a {
+      font-size: 0.85rem;
+      line-height: 1.85;
+      color: rgba(255,255,255,0.5);
+    }
+
+    footer a { text-decoration: none; transition: color 0.15s; }
+    footer a:hover { color: var(--accent); }
+    footer ul { list-style: none; padding: 0; }
+    footer ul li { margin-bottom: 9px; }
+
+    footer ul li a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer ul li a::before {
+      content: '›';
+      color: var(--accent);
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    .footer-bottom {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.25);
+    }
+
+    /* ── WHEEL LINKS ── */
+    .wheel-links-wrapper {
+      margin-top: 36px;
+      padding: 26px;
+      background: var(--surface);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    /* ── FULL SECTION ── */
+    .full-section { width: 100%; padding: 20px; text-align: center; }
+
+    /* ── MAP ── */
+    .map-embed iframe {
+      border-radius: 10px;
+      box-shadow: 0 8px 32px rgba(15,23,42,0.1);
+      width: 100%;
+      max-width: 1100px;
+      height: 450px;
+      border: none;
+    }
+
+    /* ── SCROLL ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim { animation: fadeUp 0.55s ease both; }
+    .anim-d1 { animation-delay: 0.08s; }
+    .anim-d2 { animation-delay: 0.18s; }
+    .anim-d3 { animation-delay: 0.28s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .anim { animation: none; }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .upper-menu { padding: 0 18px; }
+      .menu-links { gap: 2px; }
+      .menu-links a { padding: 6px 8px; font-size: 0.8rem; }
+      .hero-inner { padding: 64px 20px 96px; }
+      #introduction .max-w-7xl,
+      #content-images .max-w-7xl,
+      footer .max-w-7xl { padding: 0 20px; }
+      .toc ul { grid-template-columns: 1fr; }
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <div class="upper-menu">
+    <div class="brand-name">
+      <a href="https://walk-in-clinic-whitby.vercel.app/">Dunlop St Medical Center</a>
+    </div>
+    <div class="menu-links">
+      <a href="https://walk-in-clinic-whitby.vercel.app/">Home</a>
+      <div class="dropdown">
+        <a href="#services" class="dropbtn">Services ▾</a>
+        <div class="dropdown-content" id="servicesDropdown">
+          <ul>
+            <li><a href="https://walk-in-clinic-whitby.vercel.app/" class="text-blue-600 hover:underline">Walk-In Doctor Whitby</a></li>
+<li><a href="https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-for-common-health-concerns-in-whitby.html" class="text-blue-600 hover:underline">Walk-In Doctor for Common Health Concerns in Whitby</a></li>
+<li><a href="https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-for-referrals-in-whitby.html" class="text-blue-600 hover:underline">Walk-In Doctor for Referrals in Whitby</a></li>
+<li><a href="https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-for-medication-questions-in-whitby.html" class="text-blue-600 hover:underline">Walk-In Doctor for Medication Questions in Whitby</a></li>
+<li><a href="https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-near-me-in-whitby.html" class="text-blue-600 hover:underline">Walk-In Doctor Near Me in Whitby</a></li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══ HERO ══ -->
+  <section id="home">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Trusted Service Experts</div>
+      <h1>Walk-In Doctor for Medication Questions in Whitby</h1>
+      <div class="hero-accent-line"></div>
+    </div>
+  </section>
+
+  <!-- ══ BANNER ══ -->
+  <section class="banner-container">
+    <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/1.jpg" alt="Dunlop St Medical Center Banner" class="banner-image">
+  </section>
+
+
+  <!-- ══ INTRODUCTION ══ -->
+  <section id="introduction" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-gray-800 mb-4">At Dunlop St Medical Center, we recognize that medication-related inquiries can arise unexpectedly. Whether it's about dosage, side effects, or potential interactions between drugs, our <a href="https://dunlopmedical.ca/walk-in-clinic-whitby/" style="color:blue;">walk-in clinic</a> provides direct access to knowledgeable professionals who can address these concerns. Residents of Whitby often find themselves with pressing medication questions on weekends or evenings when regular doctor’s offices may be closed.</p>
+<p class="text-gray-800 mb-4">When you visit our clinic, no appointment is needed, which means you can get answers to your medication queries when it matters most. Our team can provide information about prescription renewals and over-the-counter options to ensure your treatment continues smoothly. Take, for instance, a local patient who came in with questions about a new prescription—our team was able to explain potential side effects and alternative medications in a clear and informative manner.</p>
+<p class="text-gray-800 mb-4">Understanding the importance of timely guidance, our staff can quickly help determine if your medication requires a follow-up or an adjustment. This immediate attention can make a significant difference in how medication affects your daily life. Many patients walk away feeling relieved and informed, as they leave with a greater understanding of their treatment plans.</p>
+
+      <!-- IF_LINK_WHEEL_START -->
+      <a href='https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-for-common-health-concerns-in-whitby.html' class='text-blue-600 hover:underline'>Walk-In Doctor for Common Health Concerns in Whitby | Dunlop St Medical Center</a><br><a href='https://walk-in-clinic-whitby.vercel.app/' class='text-blue-600 hover:underline'>Walk-In Doctor Whitby | Dunlop St Medical Center</a><br><a href='https://walk-in-clinic-whitby.vercel.app/walk-in-doctor-near-me-in-whitby.html' class='text-blue-600 hover:underline'>Walk-In Doctor Near Me in Whitby | Dunlop St Medical Center</a><br>
+      <!-- IF_LINK_WHEEL_END -->
+    </div>
+  </section>
+
+
+  <!-- ══ CONTENT WITH IMAGES ══ -->
+  <section id="content-images" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Row 1 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/2.jpeg" alt="Walk-in clinic Whitby">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Understanding Medication Questions at Our Walk-In Clinic in Whitby</h3>
+<p class="text-gray-800 mb-4">Moreover, we offer a pharmacy on-site, allowing patients to get their prescriptions filled right after their medical consultation. This convenience ensures that you do not have to make multiple stops to access the medications your health depends on. A common scenario is someone needing a quick refill of antibiotics—by combining our walk-in service with pharmacy access, we streamline the process for you.</p>
+<p class="text-gray-800 mb-4">Dunlop St Medical Center is open 7 days a week, catering to those who might have hectic schedules or unexpected health concerns. This flexibility means that you can come in and receive expert answers to your medication queries whenever the need arises. Knowing a trusted resource is available helps reduce anxiety related to medication management.</p>
+<p class="text-gray-800 mb-4">Finally, our team encourages all patients to bring in any existing prescriptions accompanied by their medication lists, helping us provide tailored advice. We want to ensure you're informed about your care and making decisions that work best for you. If you have questions or concerns about your medications, we invite you to visit us at Dunlop St Medical Center today—your health deserves immediate attention.</p>
+<p class="text-gray-800 mb-4">Determining when to seek assistance for medication-related issues can sometimes be confusing. Many Whitby residents wonder when a <a href="https://dunlopmedical.ca/walk-in-clinic-whitby/" style="color:blue;">walk-in clinic</a> is the best option versus waiting for their regular doctor. Our clinic is an ideal choice when you experience troubling side effects or if you've missed a dosage and need guidance on what to do next.</p>
+<p class="text-gray-800 mb-4">A common scenario is encountering medication side effects that may not seem severe but are bothersome enough to warrant a consultation. Our staff can quickly assess the situation and provide advice—whether you need an adjustment in dosage or an alternative medication. For example, if a patient feels nauseated after starting a new medication, we can suggest possible solutions during their visit.</p>
+<p class="text-gray-800 mb-4">Additionally, understanding the interactions between multiple medications can help prevent serious complications. If you're taking several prescriptions and are unsure about how they might affect one another, our walk-in clinic is equipped to clarify these relationships. We have the latest clinical resources available to offer expert recommendations that are tailored to your medication regimen.</p>
+        </div>
+      </div>
+
+      <!-- Row 2 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>When to Seek Assistance for Medication Issues in Whitby</h3>
+<p class="text-gray-800 mb-4">Furthermore, if you've recently had a change in your health status, such as a new diagnosis or surgery, it is advisable to seek assistance regarding your medications. This step ensures that all aspects of your treatment plan are coordinated effectively. For instance, a patient recovering from surgery might need adjustments to pain management medications—visiting us can provide necessary insights.</p>
+<p class="text-gray-800 mb-4">In emergencies, such as severe reactions or new symptoms impacting your ability to take medication, immediate medical advice is crucial. Our staff can evaluate the situation and determine if further intervention is needed. Knowing you can access trusted medical assistance around the clock empowers our patients to take charge of their health without hesitation.</p>
+<p class="text-gray-800 mb-4">If you have lingering questions or concerns about your medications, don’t hesitate to stop by Dunlop St Medical Center. We’re here to offer timely, professional assistance and help you make informed decisions regarding your health. Your peace of mind and wellbeing are our priorities, so reach out today!</p>
+<p class="text-gray-800 mb-4">At Dunlop St Medical Center, we strive to address common medication queries that arise in the community. Many of our patients inquire about effective pain management and the best over-the-counter options available. This kind of guidance is critical, especially in a busy area like Whitby, where residents juggle numerous responsibilities.</p>
+<p class="text-gray-800 mb-4">For example, many individuals experience headaches or minor illnesses that prompt questions about appropriate pain relief methods. Our walk-in clinic can provide personalized recommendations based on your unique health history and current medications. Patients often leave feeling empowered with practical solutions that fit their lifestyle and health needs.</p>
+<p class="text-gray-800 mb-4">Afternoon visits frequently include inquiries about new prescriptions, which can feel overwhelming at first. We take the time to break down dosage instructions, potential side effects, and how to incorporate them into your daily routine. This clarity ensures that you are using your medications safely and effectively, leading to better adherence and outcomes.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/3.jpeg" alt="Walk-in clinic Whitby services">
+        </div>
+      </div>
+
+      <!-- Row 3 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/family-doctor-+whitby.jpg" alt="Family doctor Whitby">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Our Commitment to Knowledge About Common Medication Queries</h3>
+<p class="text-gray-800 mb-4">Sometimes, patients come in with concerns about reducing or discontinuing their medications. In these cases, our knowledgeable staff can discuss options and help devise a tapering plan, if necessary. Knowing what to expect throughout this process can alleviate worries and give patients confidence in their decisions.</p>
+<p class="text-gray-800 mb-4">Our staff also frequently addresses questions regarding allergies to medications, a topic that is particularly important for local residents. If you suspect an allergic reaction or have experienced one in the past, we can review alternatives that may work better for your body. Awareness and communication about medication allergies can significantly enhance your treatment experience.</p>
+<p class="text-gray-800 mb-4">If you have questions about medications or need reassurance about any aspect of your treatment plan, visit us at Dunlop St Medical Center. We take the time to ensure that you leave our clinic informed and confident about your medications. Our goal is to support your health in a way that’s practical for you—reach out whenever you need us!</p>
+<p class="text-gray-800 mb-4">Choosing the right medical facility for your medication-related concerns can greatly impact your wellbeing. At Dunlop St Medical Center, our walk-in clinic is designed to provide prompt assistance tailored specifically to each individual's needs. Many Whitby residents appreciate our no-appointment policy, allowing for immediate consultations during unexpected medication questions.</p>
+<p class="text-gray-800 mb-4">Being situated in the heart of Whitby makes us easily accessible for those needing quick answers about their medications. The convenience of walking in without an appointment offers a same-day solution to pressing health inquiries. Many patients mention how this accessibility sets us apart from other healthcare providers.</p>
+<p class="text-gray-800 mb-4">Our clinic takes pride in our knowledgeable staff who can quickly provide information about numerous medications. From discussing insurance coverage for prescriptions to offering advice on managing side effects, you will find reliable answers during your visit. Local residents often comment on how our team takes the time to explain things thoroughly, ensuring they leave with clarity.</p>
+        </div>
+      </div>
+
+      <!-- Row 4 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Why Choose Our Walk-In Clinic for Medication-Related Concerns in Whitby</h3>
+<p class="text-gray-800 mb-4">Additionally, with our pharmacy located on-site, we create a streamlined service that saves time and effort for our patients. After addressing your medication questions, you can fill your prescriptions without needing to travel to another location. This efficient setup is especially helpful for busy families juggling multiple care needs.</p>
+<p class="text-gray-800 mb-4">As a community-focused clinic, we understand the importance of building trust. Patients can feel secure in sharing personal health details, knowing we strive to provide confidential and tailored care. We aim for every individual to feel comfortable and informed regarding their treatment options.</p>
+<p class="text-gray-800 mb-4">If you need guidance about medications or have pressing questions about your health, we encourage you to visit the Dunlop St Medical Center. Our walk-in clinic is ready to serve and support you with all your medication concerns. Take the first step towards informed health decisions—come see us today!</p>
+<p class="text-gray-800 mb-4">Residents in Whitby often find themselves with urgent medication questions, especially regarding prescriptions or side effects. Our walk-in clinic offers immediate access to medical professionals who can provide guidance without the need for a prior appointment. This service is particularly useful for individuals who may not have a family doctor available to answer their queries.</p>
+<p class="text-gray-800 mb-4">When you visit Dunlop St Medical Center, you can inquire about common issues such as potential drug interactions or the correct dosage for your needs. For example, if you've recently been prescribed a medication and are unsure about its compatibility with your current treatments, a walk-in doctor can help clarify those concerns right away. This immediate access can help prevent complications and enhance medication adherence.</p>
+<p class="text-gray-800 mb-4">In addition, walk-in services can assist patients in understanding the importance of adherence to prescribed treatment regimens. For instance, a Whitby resident who needs a refill for their blood pressure medication can consult with our physicians to discuss the necessity of staying on track. Understanding the role of medication in managing chronic health conditions is vital for optimal health outcomes.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/whitby-walk-in+clinic.jpg" alt="Whitby walk-in clinic">
+        </div>
+      </div>
+
+      <!-- Row 5 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/logo.jpeg" alt="Dunlop St Medical Center Whitby">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>Common Medication Questions Addressed by Walk-In Doctors in Whitby</h3>
+<p class="text-gray-800 mb-4">Many individuals may also have questions about over-the-counter medications and their effects. Our doctors can provide information on suitable choices for conditions like allergies or minor pain. This is particularly beneficial for parents in Whitby who need to select appropriate treatments for their children without added worry.</p>
+<p class="text-gray-800 mb-4">If someone experiences side effects after starting a new medication, our team is equipped to guide them on the next steps. Whether it's adjusting the dosage or exploring alternative medications, walk-in visits ensure that your concerns are addressed promptly. This swift response is especially crucial for Whitby residents juggling busy schedules and family responsibilities.</p>
+<p class="text-gray-800 mb-4">Finally, we offer guidance on identifying when to seek further medical assistance. If a patient experiences unusual symptoms after starting a medication, our doctors can assess whether immediate follow-up is necessary. This proactive approach supports Whitby residents in maintaining their health and well-being efficiently.</p>
+<p class="text-gray-800 mb-4">In Whitby, medication management is essential for ensuring that patients maintain their health effectively. Our clinic provides accessible services for those who require ongoing medication adjustments or have concerns about their prescriptions. Patients can consult with our walk-in doctors to discuss their medication plans without needing a scheduled appointment.</p>
+<p class="text-gray-800 mb-4">Each visit to Dunlop St Medical Center allows patients to receive tailored advice and recommendations based on their unique health profiles. For instance, if someone is experiencing issues with a chronic condition, our physicians can review current medications and suggest changes as needed. This level of attention helps patients navigate their treatment options efficiently.</p>
+<p class="text-gray-800 mb-4">Educating patients on the purpose and potential side effects of their medications is another priority for our clinic. Whether someone is starting a new prescription or reassessing long-term treatments, our doctors ensure that patients clearly understand their options. In East Whitby, where access to such information can be limited, our walk-in service fills a crucial gap for individual health management.</p>
+        </div>
+      </div>
+
+      <!-- Row 6 — CONTENT LEFT | IMAGE RIGHT -->
+      <div class="content-row img-right">
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>The Importance of Medication Management at Dunlop St Medical Center</h3>
+<p class="text-gray-800 mb-4">Additionally, regular check-ups at Dunlop St Medical Center allow for close monitoring of medication efficacy and safety. Patients can stop by at their convenience, making it easier to maintain follow-up consultations. This model is particularly beneficial for local residents who may have unpredictable schedules but still need consistent healthcare support.</p>
+<p class="text-gray-800 mb-4">If a patient has questions about medication costs or the coverage provided by OHIP, our staff can assist. Residents can ensure they understand their options when it comes to pharmacological expenses, allowing for better financial planning. This service helps alleviate some of the stress that comes with healthcare costs.</p>
+<p class="text-gray-800 mb-4">Ultimately, our clinic is dedicated to helping Whitby residents better manage their medications, ensuring that they can achieve the best possible health outcomes. To take control of your medication management today, visit us or reach out to book your appointment at Dunlop St Medical Center.</p>
+<p class="text-gray-800 mb-4">In Whitby, residents may wonder when it's best to utilize walk-in services for medication-related issues. If you have urgent questions about your prescriptions, such as dealing with unexpected side effects or refills, our clinic is an excellent resource. Walk-in consultations eliminate the waiting time associated with appointment-based visits.</p>
+<p class="text-gray-800 mb-4">For example, a parent in Whitby may need immediate advice on administering medication to their child who might be experiencing a reaction. Our professionals are available to assess the situation, suggest alternative treatments, or provide reassurance about next steps. This timely guidance can prevent escalation of health issues and foster better outcomes for families.</p>
+<p class="text-gray-800 mb-4">Walk-in services are also beneficial for residents with chronic conditions requiring ongoing medication adjustments. If a patient feels their current prescription is not as effective, visiting our clinic can provide the necessary evaluation and prompt changes. Making these adjustments quickly is crucial for managing conditions like diabetes or hypertension effectively.</p>
+        </div>
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/1.jpg" alt="Walk-in clinic Whitby">
+        </div>
+      </div>
+
+      <!-- Row 7 — IMAGE LEFT | CONTENT RIGHT -->
+      <div class="content-row img-left">
+        <div class="content-img-wrap">
+          <img src="https://localseorank.s3.eu-north-1.amazonaws.com/walk-in-clinic-whitby/2.jpeg" alt="Walk-in clinic Whitby">
+        </div>
+        <div class="content-text-wrap">
+          <h3 class='text-2xl font-semibold mb-4'>When to Use Walk-In Services for Medication Issues in Whitby</h3>
+<p class="text-gray-800 mb-4">Understanding the importance of medication timing and adherence can also bring individuals to our walk-in services. Residents are often seeking clarification on when to take their medications or how to manage doses effectively while traveling. Our team can offer practical advice specific to each patient's lifestyle and obligations in Whitby.</p>
+<p class="text-gray-800 mb-4">Patients unsure about whether to visit the emergency room for medication reactions can consult with us first. Our physicians can assess their symptoms and provide advice on whether immediate emergency care is necessary. This option helps locals avoid unnecessary ER visits, allowing them to utilize emergency resources for true emergencies.</p>
+<p class="text-gray-800 mb-4">In summary, Dunlop St Medical Center is your reliable choice for addressing various medication-related concerns in Whitby. When questions arise, consider visiting our walk-in clinic to receive immediate care and guidance. Our team is here to assist you in maintaining your health and managing your medications effectively.</p>
+<p class="text-gray-800 mb-4">A child's fever at 8pm, a sprained ankle on a Sunday, a sick note needed before Monday — these are the moments Whitby residents need same-day walk-in care. Often, healthcare cannot wait for scheduled appointments or long wait times at emergency rooms. People of all ages, from busy parents to active seniors, frequently visit walk-in clinics for quick assessments and treatment of injuries or illnesses. When faced with a pressing medical issue, immediate access to a doctor can make all the difference.</p>
+<p class="text-gray-800 mb-4">Dunlop St Medical Center is your trustworthy local option for urgent healthcare needs. Our walk-in clinic is open 7 days a week, ensuring you can receive care when it is most convenient for you. Patients benefit from our pharmacy services, making prescription refills straightforward and efficient. Contact us for your immediate healthcare needs without the stress of an appointment!</p>
+<p class="text-gray-800 mb-4">Dunlop St Medical Center offers essential walk-in clinic services for residents living in Whitby. Our walk-in clinic is open 7 days a week, providing access to healthcare during evenings and weekends when many family doctors may not be available. This flexibility ensures that you can receive timely medical attention for unexpected health issues, such as respiratory infections or minor injuries.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══ MAP ══ -->
+  <section style="background:var(--surface); padding:64px 0;">
+    <div style="max-width:1100px; margin:0 auto; padding:0 52px;">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2875.965239217616!2d-78.9488871!3d43.8772718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d51f41d808c59b%3A0xcca45462058f9263!2sDunlop%20St%20Medical%20Center!5e0!3m2!1sen!2sca!4v1782277057002!5m2!1sen!2sca" width="100%" height="450" style="border:0; border-radius:10px; box-shadow:0 8px 32px rgba(15,23,42,0.1); display:block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </section>
+
+  <!-- ══ FAQs ══ -->
+  <section id="faqs" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="space-y-6">
+        <section class="faq-section space-y-4">
+          <div class="mb-8">
+<h3 class="text-2xl font-semibold mb-4">Frequently Asked Questions</h3>
+
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How long does it take to receive a referral from a walk-in doctor?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A Typically, you will receive your referral immediately during your appointment at Dunlop St Medical Center, barring any special circumstances. Most patients can expect to leave with the necessary paperwork to see a specialist within the same visit.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q Is there a cost for walk-in services at Dunlop St Medical Center?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A For individuals with a valid OHIP card, standard walk-in services at Dunlop St Medical Center are provided at no cost. This includes services such as assessments for minor injuries and illnesses, prescription refills, and sick notes.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q What do I need to bring to my appointment at Dunlop St Medical Center?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A To ensure a smooth visit, please bring your OHIP card, a list of any medications you are currently taking, and any relevant medical history. If you have previous test results that pertain to your current health issue, those can also provide helpful context for our doctors.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q How can I follow up with the walk-in clinic after receiving a referral?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A You can follow up with Dunlop St Medical Center directly by visiting the clinic or calling our front desk for any inquiries related to your referral. If necessary, our staff can assist you with managing your next steps and provide any additional information needed.
+  </div>
+</details>
+            
+<details class="mb-4 bg-gray-50 p-4 rounded-lg">
+  <summary class="font-semibold text-lg cursor-pointer hover:text-blue-600 transition-colors">Q What should I bring to my appointment at Dunlop St Medical Center?</summary>
+  <div class="faq-content mt-3 text-gray-700">
+    A When visiting Dunlop St Medical Center, it’s important to bring your OHIP card, as this will allow for coverage of most standard services. Additionally, bringing a list of any current medications or medical conditions can help the doctor provide more tailored advice during your visit.
+  </div>
+</details>
+            </div>
+
+        </section>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="max-w-7xl">
+      <div class="grid">
+
+        <!-- Contact -->
+        <div>
+          <h3>Contact Us</h3>
+          <p style="margin-bottom:6px"> Town plaza, 601 Dundas St W Unit#5, Whitby, ON L1N 2N3</p>
+          <p style="margin-bottom:4px">Phone: <a href="tel: (905) 444-4307"> (905) 444-4307</a></p>
+          <p><a href="https://dunlopmedical.ca/" rel="Nofollow">https://dunlopmedical.ca/</a></p>
+          <p><a href="https://walk-in-clinic-whitby.vercel.app/sitemap.html" rel="Nofollow">Sitemap</a></p>
+        </div>
+
+        <!-- Important Links -->
+        <div>
+          <h3>Important Links</h3>
+          <ul>
+            <li><a href="https://walk-in-clinic-whitby.netlify.app/" class="text-blue-600 hover:underline">Walk-In Clinic Whitby</a></li>
+<li><a href="https://walk-in-clinic-whitby.github.io/walk-in-clinic-whitby/" class="text-blue-600 hover:underline">Whitby Walk In Clinic</a></li>
+<li><a href="https://walk-in-clinic-whitby-d890ed.gitlab.io" class="text-blue-600 hover:underline">Walk-In Clinic</a></li>
+<li><a href="https://walk-in-clinic-whitby.pages.dev/" class="text-blue-600 hover:underline">Family Doctor Whitby</a></li>
+<li><a href="https://walk-in-clinic-whitby.vercel.app/" class="text-blue-600 hover:underline">Family Doctors in Whitby Accepting New Patients</a></li>
+<li><a href="https://s3.us-east-005.backblazeb2.com/localseorank/walk-in-clinic-whitby/index.html" class="text-blue-600 hover:underline">Whitby Family Practice</a></li>
+<li><a href="https://s3.eu-north-1.amazonaws.com/localseorank/walk-in-clinic-whitby/index.html" class="text-blue-600 hover:underline">Medical Clinic Whitby</a></li>
+<li><a href="https://sites.google.com/view/walk-in-clinic-whitby/home" class="text-blue-600 hover:underline">Walk-In Clinic Whitby</a></li>
+
+          </ul>
+        </div>
+
+        <!-- Social slot -->
+        <div></div>
+
+      </div>
+
+      <div class="footer-bottom">Copyright &copy; 2026 Corehome AppliancesFix.</div>
+    </div>
+  </footer>
+
+  <script>
+    function scrollCarSlider(direction) {
+      const slider = document.getElementById('carSlider');
+      slider.scrollBy({ left: direction * 320, behavior: 'smooth' });
+    }
+  </script>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const item = this.closest('.faq-item');
+        const isOpen = item.classList.contains('faq-open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('faq-open'));
+        if (!isOpen) item.classList.add('faq-open');
+      });
+    });
+
+    // Dropdown flip
+    document.querySelectorAll('.dropdown').forEach(function(dropdown) {
+      dropdown.addEventListener('mouseenter', function() {
+        var content = this.querySelector('.dropdown-content');
+        if (!content) return;
+        content.classList.remove('drop-up');
+        content.style.display = 'block';
+        var rect = content.getBoundingClientRect();
+        var vh = window.innerHeight;
+        if (rect.bottom > vh) {
+          content.classList.add('drop-up');
+          var triggerRect = this.getBoundingClientRect();
+          content.style.maxHeight = (triggerRect.top - 16) + 'px';
+        } else {
+          content.style.maxHeight = (vh - rect.top - 16) + 'px';
+        }
+      });
+      dropdown.addEventListener('mouseleave', function() {
+        var content = this.querySelector('.dropdown-content');
+        if (!content) return;
+        content.style.display = '';
+        content.style.maxHeight = '';
+      });
+    });
+  </script>
+</body>
+</html>
